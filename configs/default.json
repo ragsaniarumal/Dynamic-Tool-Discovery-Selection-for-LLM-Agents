@@ -1,0 +1,11 @@
+{
+  "discovery_top_k": 4,
+  "attempt_budgets": [1, 3, 5],
+  "failure_classes": [
+    "tool_selection",
+    "missing_argument",
+    "wrong_argument_type",
+    "execution_error",
+    "premature_termination"
+  ]
+}
