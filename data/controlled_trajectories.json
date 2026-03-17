@@ -1,0 +1,1906 @@
+[
+  {
+    "task_id": "diag_000",
+    "user_request": "Please complete operation search orders for case 0",
+    "expected_tool": "search_orders",
+    "ground_truth_failure": "tool_selection",
+    "steps": [
+      {
+        "tool_name": "quote_shipping",
+        "arguments": {},
+        "error": null,
+        "terminated": false
+      }
+    ]
+  },
+  {
+    "task_id": "diag_001",
+    "user_request": "Please complete operation get order for case 1",
+    "expected_tool": "get_order",
+    "ground_truth_failure": "execution_error",
+    "steps": [
+      {
+        "tool_name": "get_order",
+        "arguments": {},
+        "error": null,
+        "terminated": false
+      }
+    ]
+  },
+  {
+    "task_id": "diag_002",
+    "user_request": "Please complete operation cancel order for case 2",
+    "expected_tool": "cancel_order",
+    "ground_truth_failure": "wrong_argument_type",
+    "steps": [
+      {
+        "tool_name": "cancel_order",
+        "arguments": {
+          "order_id": 999,
+          "reason": "value-2"
+        },
+        "error": null,
+        "terminated": false
+      }
+    ]
+  },
+  {
+    "task_id": "diag_003",
+    "user_request": "Please complete operation refund order for case 3",
+    "expected_tool": "refund_order",
+    "ground_truth_failure": "execution_error",
+    "steps": [
+      {
+        "tool_name": "refund_order",
+        "arguments": {
+          "order_id": "value-3",
+          "amount": 4.0
+        },
+        "error": "transient backend timeout",
+        "terminated": false
+      }
+    ]
+  },
+  {
+    "task_id": "diag_004",
+    "user_request": "Please complete operation update address for case 4",
+    "expected_tool": "update_address",
+    "ground_truth_failure": "premature_termination",
+    "steps": [
+      {
+        "tool_name": "update_address",
+        "arguments": {
+          "order_id": "value-4",
+          "address": "value-4"
+        },
+        "error": null,
+        "terminated": true
+      }
+    ]
+  },
+  {
+    "task_id": "diag_005",
+    "user_request": "Please complete operation search products for case 5",
+    "expected_tool": "search_products",
+    "ground_truth_failure": "tool_selection",
+    "steps": [
+      {
+        "tool_name": "get_order",
+        "arguments": {},
+        "error": null,
+        "terminated": false
+      }
+    ]
+  },
+  {
+    "task_id": "diag_006",
+    "user_request": "Please complete operation get product for case 6",
+    "expected_tool": "get_product",
+    "ground_truth_failure": "missing_argument",
+    "steps": [
+      {
+        "tool_name": "get_product",
+        "arguments": {},
+        "error": null,
+        "terminated": false
+      }
+    ]
+  },
+  {
+    "task_id": "diag_007",
+    "user_request": "Please complete operation create ticket for case 7",
+    "expected_tool": "create_ticket",
+    "ground_truth_failure": "wrong_argument_type",
+    "steps": [
+      {
+        "tool_name": "create_ticket",
+        "arguments": {
+          "topic": 999,
+          "message": "value-7"
+        },
+        "error": null,
+        "terminated": false
+      }
+    ]
+  },
+  {
+    "task_id": "diag_008",
+    "user_request": "Please complete operation lookup policy for case 8",
+    "expected_tool": "lookup_policy",
+    "ground_truth_failure": "execution_error",
+    "steps": [
+      {
+        "tool_name": "lookup_policy",
+        "arguments": {
+          "policy": "value-8"
+        },
+        "error": "transient backend timeout",
+        "terminated": false
+      }
+    ]
+  },
+  {
+    "task_id": "diag_009",
+    "user_request": "Please complete operation check inventory for case 9",
+    "expected_tool": "check_inventory",
+    "ground_truth_failure": "premature_termination",
+    "steps": [
+      {
+        "tool_name": "check_inventory",
+        "arguments": {
+          "product_id": "value-9"
+        },
+        "error": null,
+        "terminated": true
+      }
+    ]
+  },
+  {
+    "task_id": "diag_010",
+    "user_request": "Please complete operation reserve inventory for case 10",
+    "expected_tool": "reserve_inventory",
+    "ground_truth_failure": "tool_selection",
+    "steps": [
+      {
+        "tool_name": "search_orders",
+        "arguments": {},
+        "error": null,
+        "terminated": false
+      }
+    ]
+  },
+  {
+    "task_id": "diag_011",
+    "user_request": "Please complete operation quote shipping for case 11",
+    "expected_tool": "quote_shipping",
+    "ground_truth_failure": "missing_argument",
+    "steps": [
+      {
+        "tool_name": "quote_shipping",
+        "arguments": {
+          "weight": 2.0
+        },
+        "error": null,
+        "terminated": false
+      }
+    ]
+  },
+  {
+    "task_id": "diag_012",
+    "user_request": "Please complete operation track shipment for case 12",
+    "expected_tool": "track_shipment",
+    "ground_truth_failure": "wrong_argument_type",
+    "steps": [
+      {
+        "tool_name": "track_shipment",
+        "arguments": {
+          "tracking_no": 999
+        },
+        "error": null,
+        "terminated": false
+      }
+    ]
+  },
+  {
+    "task_id": "diag_013",
+    "user_request": "Please complete operation send email for case 13",
+    "expected_tool": "send_email",
+    "ground_truth_failure": "execution_error",
+    "steps": [
+      {
+        "tool_name": "send_email",
+        "arguments": {
+          "to": "value-13",
+          "subject": "value-13",
+          "body": "value-13"
+        },
+        "error": null,
+        "terminated": false
+      }
+    ]
+  },
+  {
+    "task_id": "diag_014",
+    "user_request": "Please complete operation update customer for case 14",
+    "expected_tool": "update_customer",
+    "ground_truth_failure": "premature_termination",
+    "steps": [
+      {
+        "tool_name": "update_customer",
+        "arguments": {
+          "customer_id": "value-14",
+          "field": "value-14",
+          "value": "value-14"
+        },
+        "error": null,
+        "terminated": true
+      }
+    ]
+  },
+  {
+    "task_id": "diag_015",
+    "user_request": "Please complete operation search orders for case 15",
+    "expected_tool": "search_orders",
+    "ground_truth_failure": "tool_selection",
+    "steps": [
+      {
+        "tool_name": "track_shipment",
+        "arguments": {},
+        "error": null,
+        "terminated": false
+      }
+    ]
+  },
+  {
+    "task_id": "diag_016",
+    "user_request": "Please complete operation get order for case 16",
+    "expected_tool": "get_order",
+    "ground_truth_failure": "missing_argument",
+    "steps": [
+      {
+        "tool_name": "get_order",
+        "arguments": {},
+        "error": null,
+        "terminated": false
+      }
+    ]
+  },
+  {
+    "task_id": "diag_017",
+    "user_request": "Please complete operation cancel order for case 17",
+    "expected_tool": "cancel_order",
+    "ground_truth_failure": "wrong_argument_type",
+    "steps": [
+      {
+        "tool_name": "cancel_order",
+        "arguments": {
+          "order_id": 999,
+          "reason": "value-17"
+        },
+        "error": null,
+        "terminated": false
+      }
+    ]
+  },
+  {
+    "task_id": "diag_018",
+    "user_request": "Please complete operation refund order for case 18",
+    "expected_tool": "refund_order",
+    "ground_truth_failure": "execution_error",
+    "steps": [
+      {
+        "tool_name": "refund_order",
+        "arguments": {
+          "order_id": "value-18",
+          "amount": 9.0
+        },
+        "error": "transient backend timeout",
+        "terminated": false
+      }
+    ]
+  },
+  {
+    "task_id": "diag_019",
+    "user_request": "Please complete operation update address for case 19",
+    "expected_tool": "update_address",
+    "ground_truth_failure": "premature_termination",
+    "steps": [
+      {
+        "tool_name": "update_address",
+        "arguments": {
+          "order_id": "value-19",
+          "address": "value-19"
+        },
+        "error": null,
+        "terminated": true
+      }
+    ]
+  },
+  {
+    "task_id": "diag_020",
+    "user_request": "Please complete operation search products for case 20",
+    "expected_tool": "search_products",
+    "ground_truth_failure": "tool_selection",
+    "steps": [
+      {
+        "tool_name": "update_address",
+        "arguments": {},
+        "error": null,
+        "terminated": false
+      }
+    ]
+  },
+  {
+    "task_id": "diag_021",
+    "user_request": "Please complete operation get product for case 21",
+    "expected_tool": "get_product",
+    "ground_truth_failure": "missing_argument",
+    "steps": [
+      {
+        "tool_name": "get_product",
+        "arguments": {},
+        "error": null,
+        "terminated": false
+      }
+    ]
+  },
+  {
+    "task_id": "diag_022",
+    "user_request": "Please complete operation create ticket for case 22",
+    "expected_tool": "create_ticket",
+    "ground_truth_failure": "wrong_argument_type",
+    "steps": [
+      {
+        "tool_name": "create_ticket",
+        "arguments": {
+          "topic": 999,
+          "message": "value-22"
+        },
+        "error": null,
+        "terminated": false
+      }
+    ]
+  },
+  {
+    "task_id": "diag_023",
+    "user_request": "Please complete operation lookup policy for case 23",
+    "expected_tool": "lookup_policy",
+    "ground_truth_failure": "execution_error",
+    "steps": [
+      {
+        "tool_name": "lookup_policy",
+        "arguments": {
+          "policy": "value-23"
+        },
+        "error": "transient backend timeout",
+        "terminated": false
+      }
+    ]
+  },
+  {
+    "task_id": "diag_024",
+    "user_request": "Please complete operation check inventory for case 24",
+    "expected_tool": "check_inventory",
+    "ground_truth_failure": "premature_termination",
+    "steps": [
+      {
+        "tool_name": "check_inventory",
+        "arguments": {
+          "product_id": "value-24"
+        },
+        "error": null,
+        "terminated": true
+      }
+    ]
+  },
+  {
+    "task_id": "diag_025",
+    "user_request": "Please complete operation reserve inventory for case 25",
+    "expected_tool": "reserve_inventory",
+    "ground_truth_failure": "execution_error",
+    "steps": [
+      {
+        "tool_name": "refund_order",
+        "arguments": {},
+        "error": null,
+        "terminated": false
+      }
+    ]
+  },
+  {
+    "task_id": "diag_026",
+    "user_request": "Please complete operation quote shipping for case 26",
+    "expected_tool": "quote_shipping",
+    "ground_truth_failure": "missing_argument",
+    "steps": [
+      {
+        "tool_name": "quote_shipping",
+        "arguments": {
+          "weight": 7.0
+        },
+        "error": null,
+        "terminated": false
+      }
+    ]
+  },
+  {
+    "task_id": "diag_027",
+    "user_request": "Please complete operation track shipment for case 27",
+    "expected_tool": "track_shipment",
+    "ground_truth_failure": "wrong_argument_type",
+    "steps": [
+      {
+        "tool_name": "track_shipment",
+        "arguments": {
+          "tracking_no": 999
+        },
+        "error": null,
+        "terminated": false
+      }
+    ]
+  },
+  {
+    "task_id": "diag_028",
+    "user_request": "Please complete operation send email for case 28",
+    "expected_tool": "send_email",
+    "ground_truth_failure": "execution_error",
+    "steps": [
+      {
+        "tool_name": "send_email",
+        "arguments": {
+          "to": "value-28",
+          "subject": "value-28",
+          "body": "value-28"
+        },
+        "error": "transient backend timeout",
+        "terminated": false
+      }
+    ]
+  },
+  {
+    "task_id": "diag_029",
+    "user_request": "Please complete operation update customer for case 29",
+    "expected_tool": "update_customer",
+    "ground_truth_failure": "premature_termination",
+    "steps": [
+      {
+        "tool_name": "update_customer",
+        "arguments": {
+          "customer_id": "value-29",
+          "field": "value-29",
+          "value": "value-29"
+        },
+        "error": null,
+        "terminated": true
+      }
+    ]
+  },
+  {
+    "task_id": "diag_030",
+    "user_request": "Please complete operation search orders for case 30",
+    "expected_tool": "search_orders",
+    "ground_truth_failure": "tool_selection",
+    "steps": [
+      {
+        "tool_name": "update_address",
+        "arguments": {},
+        "error": null,
+        "terminated": false
+      }
+    ]
+  },
+  {
+    "task_id": "diag_031",
+    "user_request": "Please complete operation get order for case 31",
+    "expected_tool": "get_order",
+    "ground_truth_failure": "missing_argument",
+    "steps": [
+      {
+        "tool_name": "get_order",
+        "arguments": {},
+        "error": null,
+        "terminated": false
+      }
+    ]
+  },
+  {
+    "task_id": "diag_032",
+    "user_request": "Please complete operation cancel order for case 32",
+    "expected_tool": "cancel_order",
+    "ground_truth_failure": "wrong_argument_type",
+    "steps": [
+      {
+        "tool_name": "cancel_order",
+        "arguments": {
+          "order_id": 999,
+          "reason": "value-32"
+        },
+        "error": null,
+        "terminated": false
+      }
+    ]
+  },
+  {
+    "task_id": "diag_033",
+    "user_request": "Please complete operation refund order for case 33",
+    "expected_tool": "refund_order",
+    "ground_truth_failure": "execution_error",
+    "steps": [
+      {
+        "tool_name": "refund_order",
+        "arguments": {
+          "order_id": "value-33",
+          "amount": 4.0
+        },
+        "error": "transient backend timeout",
+        "terminated": false
+      }
+    ]
+  },
+  {
+    "task_id": "diag_034",
+    "user_request": "Please complete operation update address for case 34",
+    "expected_tool": "update_address",
+    "ground_truth_failure": "premature_termination",
+    "steps": [
+      {
+        "tool_name": "update_address",
+        "arguments": {
+          "order_id": "value-34",
+          "address": "value-34"
+        },
+        "error": null,
+        "terminated": true
+      }
+    ]
+  },
+  {
+    "task_id": "diag_035",
+    "user_request": "Please complete operation search products for case 35",
+    "expected_tool": "search_products",
+    "ground_truth_failure": "tool_selection",
+    "steps": [
+      {
+        "tool_name": "cancel_order",
+        "arguments": {},
+        "error": null,
+        "terminated": false
+      }
+    ]
+  },
+  {
+    "task_id": "diag_036",
+    "user_request": "Please complete operation get product for case 36",
+    "expected_tool": "get_product",
+    "ground_truth_failure": "missing_argument",
+    "steps": [
+      {
+        "tool_name": "get_product",
+        "arguments": {},
+        "error": null,
+        "terminated": false
+      }
+    ]
+  },
+  {
+    "task_id": "diag_037",
+    "user_request": "Please complete operation create ticket for case 37",
+    "expected_tool": "create_ticket",
+    "ground_truth_failure": "execution_error",
+    "steps": [
+      {
+        "tool_name": "create_ticket",
+        "arguments": {
+          "topic": 999,
+          "message": "value-37"
+        },
+        "error": null,
+        "terminated": false
+      }
+    ]
+  },
+  {
+    "task_id": "diag_038",
+    "user_request": "Please complete operation lookup policy for case 38",
+    "expected_tool": "lookup_policy",
+    "ground_truth_failure": "execution_error",
+    "steps": [
+      {
+        "tool_name": "lookup_policy",
+        "arguments": {
+          "policy": "value-38"
+        },
+        "error": "transient backend timeout",
+        "terminated": false
+      }
+    ]
+  },
+  {
+    "task_id": "diag_039",
+    "user_request": "Please complete operation check inventory for case 39",
+    "expected_tool": "check_inventory",
+    "ground_truth_failure": "premature_termination",
+    "steps": [
+      {
+        "tool_name": "check_inventory",
+        "arguments": {
+          "product_id": "value-39"
+        },
+        "error": null,
+        "terminated": true
+      }
+    ]
+  },
+  {
+    "task_id": "diag_040",
+    "user_request": "Please complete operation reserve inventory for case 40",
+    "expected_tool": "reserve_inventory",
+    "ground_truth_failure": "tool_selection",
+    "steps": [
+      {
+        "tool_name": "track_shipment",
+        "arguments": {},
+        "error": null,
+        "terminated": false
+      }
+    ]
+  },
+  {
+    "task_id": "diag_041",
+    "user_request": "Please complete operation quote shipping for case 41",
+    "expected_tool": "quote_shipping",
+    "ground_truth_failure": "missing_argument",
+    "steps": [
+      {
+        "tool_name": "quote_shipping",
+        "arguments": {
+          "weight": 2.0
+        },
+        "error": null,
+        "terminated": false
+      }
+    ]
+  },
+  {
+    "task_id": "diag_042",
+    "user_request": "Please complete operation track shipment for case 42",
+    "expected_tool": "track_shipment",
+    "ground_truth_failure": "wrong_argument_type",
+    "steps": [
+      {
+        "tool_name": "track_shipment",
+        "arguments": {
+          "tracking_no": 999
+        },
+        "error": null,
+        "terminated": false
+      }
+    ]
+  },
+  {
+    "task_id": "diag_043",
+    "user_request": "Please complete operation send email for case 43",
+    "expected_tool": "send_email",
+    "ground_truth_failure": "execution_error",
+    "steps": [
+      {
+        "tool_name": "send_email",
+        "arguments": {
+          "to": "value-43",
+          "subject": "value-43",
+          "body": "value-43"
+        },
+        "error": "transient backend timeout",
+        "terminated": false
+      }
+    ]
+  },
+  {
+    "task_id": "diag_044",
+    "user_request": "Please complete operation update customer for case 44",
+    "expected_tool": "update_customer",
+    "ground_truth_failure": "premature_termination",
+    "steps": [
+      {
+        "tool_name": "update_customer",
+        "arguments": {
+          "customer_id": "value-44",
+          "field": "value-44",
+          "value": "value-44"
+        },
+        "error": null,
+        "terminated": true
+      }
+    ]
+  },
+  {
+    "task_id": "diag_045",
+    "user_request": "Please complete operation search orders for case 45",
+    "expected_tool": "search_orders",
+    "ground_truth_failure": "tool_selection",
+    "steps": [
+      {
+        "tool_name": "cancel_order",
+        "arguments": {},
+        "error": null,
+        "terminated": false
+      }
+    ]
+  },
+  {
+    "task_id": "diag_046",
+    "user_request": "Please complete operation get order for case 46",
+    "expected_tool": "get_order",
+    "ground_truth_failure": "missing_argument",
+    "steps": [
+      {
+        "tool_name": "get_order",
+        "arguments": {},
+        "error": null,
+        "terminated": false
+      }
+    ]
+  },
+  {
+    "task_id": "diag_047",
+    "user_request": "Please complete operation cancel order for case 47",
+    "expected_tool": "cancel_order",
+    "ground_truth_failure": "wrong_argument_type",
+    "steps": [
+      {
+        "tool_name": "cancel_order",
+        "arguments": {
+          "order_id": 999,
+          "reason": "value-47"
+        },
+        "error": null,
+        "terminated": false
+      }
+    ]
+  },
+  {
+    "task_id": "diag_048",
+    "user_request": "Please complete operation refund order for case 48",
+    "expected_tool": "refund_order",
+    "ground_truth_failure": "execution_error",
+    "steps": [
+      {
+        "tool_name": "refund_order",
+        "arguments": {
+          "order_id": "value-48",
+          "amount": 9.0
+        },
+        "error": "transient backend timeout",
+        "terminated": false
+      }
+    ]
+  },
+  {
+    "task_id": "diag_049",
+    "user_request": "Please complete operation update address for case 49",
+    "expected_tool": "update_address",
+    "ground_truth_failure": "execution_error",
+    "steps": [
+      {
+        "tool_name": "update_address",
+        "arguments": {
+          "order_id": "value-49",
+          "address": "value-49"
+        },
+        "error": null,
+        "terminated": true
+      }
+    ]
+  },
+  {
+    "task_id": "diag_050",
+    "user_request": "Please complete operation search products for case 50",
+    "expected_tool": "search_products",
+    "ground_truth_failure": "tool_selection",
+    "steps": [
+      {
+        "tool_name": "quote_shipping",
+        "arguments": {},
+        "error": null,
+        "terminated": false
+      }
+    ]
+  },
+  {
+    "task_id": "diag_051",
+    "user_request": "Please complete operation get product for case 51",
+    "expected_tool": "get_product",
+    "ground_truth_failure": "missing_argument",
+    "steps": [
+      {
+        "tool_name": "get_product",
+        "arguments": {},
+        "error": null,
+        "terminated": false
+      }
+    ]
+  },
+  {
+    "task_id": "diag_052",
+    "user_request": "Please complete operation create ticket for case 52",
+    "expected_tool": "create_ticket",
+    "ground_truth_failure": "wrong_argument_type",
+    "steps": [
+      {
+        "tool_name": "create_ticket",
+        "arguments": {
+          "topic": 999,
+          "message": "value-52"
+        },
+        "error": null,
+        "terminated": false
+      }
+    ]
+  },
+  {
+    "task_id": "diag_053",
+    "user_request": "Please complete operation lookup policy for case 53",
+    "expected_tool": "lookup_policy",
+    "ground_truth_failure": "execution_error",
+    "steps": [
+      {
+        "tool_name": "lookup_policy",
+        "arguments": {
+          "policy": "value-53"
+        },
+        "error": "transient backend timeout",
+        "terminated": false
+      }
+    ]
+  },
+  {
+    "task_id": "diag_054",
+    "user_request": "Please complete operation check inventory for case 54",
+    "expected_tool": "check_inventory",
+    "ground_truth_failure": "premature_termination",
+    "steps": [
+      {
+        "tool_name": "check_inventory",
+        "arguments": {
+          "product_id": "value-54"
+        },
+        "error": null,
+        "terminated": true
+      }
+    ]
+  },
+  {
+    "task_id": "diag_055",
+    "user_request": "Please complete operation reserve inventory for case 55",
+    "expected_tool": "reserve_inventory",
+    "ground_truth_failure": "tool_selection",
+    "steps": [
+      {
+        "tool_name": "track_shipment",
+        "arguments": {},
+        "error": null,
+        "terminated": false
+      }
+    ]
+  },
+  {
+    "task_id": "diag_056",
+    "user_request": "Please complete operation quote shipping for case 56",
+    "expected_tool": "quote_shipping",
+    "ground_truth_failure": "missing_argument",
+    "steps": [
+      {
+        "tool_name": "quote_shipping",
+        "arguments": {
+          "weight": 7.0
+        },
+        "error": null,
+        "terminated": false
+      }
+    ]
+  },
+  {
+    "task_id": "diag_057",
+    "user_request": "Please complete operation track shipment for case 57",
+    "expected_tool": "track_shipment",
+    "ground_truth_failure": "wrong_argument_type",
+    "steps": [
+      {
+        "tool_name": "track_shipment",
+        "arguments": {
+          "tracking_no": 999
+        },
+        "error": null,
+        "terminated": false
+      }
+    ]
+  },
+  {
+    "task_id": "diag_058",
+    "user_request": "Please complete operation send email for case 58",
+    "expected_tool": "send_email",
+    "ground_truth_failure": "execution_error",
+    "steps": [
+      {
+        "tool_name": "send_email",
+        "arguments": {
+          "to": "value-58",
+          "subject": "value-58",
+          "body": "value-58"
+        },
+        "error": "transient backend timeout",
+        "terminated": false
+      }
+    ]
+  },
+  {
+    "task_id": "diag_059",
+    "user_request": "Please complete operation update customer for case 59",
+    "expected_tool": "update_customer",
+    "ground_truth_failure": "premature_termination",
+    "steps": [
+      {
+        "tool_name": "update_customer",
+        "arguments": {
+          "customer_id": "value-59",
+          "field": "value-59",
+          "value": "value-59"
+        },
+        "error": null,
+        "terminated": true
+      }
+    ]
+  },
+  {
+    "task_id": "diag_060",
+    "user_request": "Please complete operation search orders for case 60",
+    "expected_tool": "search_orders",
+    "ground_truth_failure": "tool_selection",
+    "steps": [
+      {
+        "tool_name": "check_inventory",
+        "arguments": {},
+        "error": null,
+        "terminated": false
+      }
+    ]
+  },
+  {
+    "task_id": "diag_061",
+    "user_request": "Please complete operation get order for case 61",
+    "expected_tool": "get_order",
+    "ground_truth_failure": "execution_error",
+    "steps": [
+      {
+        "tool_name": "get_order",
+        "arguments": {},
+        "error": null,
+        "terminated": false
+      }
+    ]
+  },
+  {
+    "task_id": "diag_062",
+    "user_request": "Please complete operation cancel order for case 62",
+    "expected_tool": "cancel_order",
+    "ground_truth_failure": "wrong_argument_type",
+    "steps": [
+      {
+        "tool_name": "cancel_order",
+        "arguments": {
+          "order_id": 999,
+          "reason": "value-62"
+        },
+        "error": null,
+        "terminated": false
+      }
+    ]
+  },
+  {
+    "task_id": "diag_063",
+    "user_request": "Please complete operation refund order for case 63",
+    "expected_tool": "refund_order",
+    "ground_truth_failure": "execution_error",
+    "steps": [
+      {
+        "tool_name": "refund_order",
+        "arguments": {
+          "order_id": "value-63",
+          "amount": 4.0
+        },
+        "error": "transient backend timeout",
+        "terminated": false
+      }
+    ]
+  },
+  {
+    "task_id": "diag_064",
+    "user_request": "Please complete operation update address for case 64",
+    "expected_tool": "update_address",
+    "ground_truth_failure": "premature_termination",
+    "steps": [
+      {
+        "tool_name": "update_address",
+        "arguments": {
+          "order_id": "value-64",
+          "address": "value-64"
+        },
+        "error": null,
+        "terminated": true
+      }
+    ]
+  },
+  {
+    "task_id": "diag_065",
+    "user_request": "Please complete operation search products for case 65",
+    "expected_tool": "search_products",
+    "ground_truth_failure": "tool_selection",
+    "steps": [
+      {
+        "tool_name": "get_order",
+        "arguments": {},
+        "error": null,
+        "terminated": false
+      }
+    ]
+  },
+  {
+    "task_id": "diag_066",
+    "user_request": "Please complete operation get product for case 66",
+    "expected_tool": "get_product",
+    "ground_truth_failure": "missing_argument",
+    "steps": [
+      {
+        "tool_name": "get_product",
+        "arguments": {},
+        "error": null,
+        "terminated": false
+      }
+    ]
+  },
+  {
+    "task_id": "diag_067",
+    "user_request": "Please complete operation create ticket for case 67",
+    "expected_tool": "create_ticket",
+    "ground_truth_failure": "wrong_argument_type",
+    "steps": [
+      {
+        "tool_name": "create_ticket",
+        "arguments": {
+          "topic": 999,
+          "message": "value-67"
+        },
+        "error": null,
+        "terminated": false
+      }
+    ]
+  },
+  {
+    "task_id": "diag_068",
+    "user_request": "Please complete operation lookup policy for case 68",
+    "expected_tool": "lookup_policy",
+    "ground_truth_failure": "execution_error",
+    "steps": [
+      {
+        "tool_name": "lookup_policy",
+        "arguments": {
+          "policy": "value-68"
+        },
+        "error": "transient backend timeout",
+        "terminated": false
+      }
+    ]
+  },
+  {
+    "task_id": "diag_069",
+    "user_request": "Please complete operation check inventory for case 69",
+    "expected_tool": "check_inventory",
+    "ground_truth_failure": "premature_termination",
+    "steps": [
+      {
+        "tool_name": "check_inventory",
+        "arguments": {
+          "product_id": "value-69"
+        },
+        "error": null,
+        "terminated": true
+      }
+    ]
+  },
+  {
+    "task_id": "diag_070",
+    "user_request": "Please complete operation reserve inventory for case 70",
+    "expected_tool": "reserve_inventory",
+    "ground_truth_failure": "tool_selection",
+    "steps": [
+      {
+        "tool_name": "check_inventory",
+        "arguments": {},
+        "error": null,
+        "terminated": false
+      }
+    ]
+  },
+  {
+    "task_id": "diag_071",
+    "user_request": "Please complete operation quote shipping for case 71",
+    "expected_tool": "quote_shipping",
+    "ground_truth_failure": "missing_argument",
+    "steps": [
+      {
+        "tool_name": "quote_shipping",
+        "arguments": {
+          "weight": 2.0
+        },
+        "error": null,
+        "terminated": false
+      }
+    ]
+  },
+  {
+    "task_id": "diag_072",
+    "user_request": "Please complete operation track shipment for case 72",
+    "expected_tool": "track_shipment",
+    "ground_truth_failure": "wrong_argument_type",
+    "steps": [
+      {
+        "tool_name": "track_shipment",
+        "arguments": {
+          "tracking_no": 999
+        },
+        "error": null,
+        "terminated": false
+      }
+    ]
+  },
+  {
+    "task_id": "diag_073",
+    "user_request": "Please complete operation send email for case 73",
+    "expected_tool": "send_email",
+    "ground_truth_failure": "execution_error",
+    "steps": [
+      {
+        "tool_name": "send_email",
+        "arguments": {
+          "to": "value-73",
+          "subject": "value-73",
+          "body": "value-73"
+        },
+        "error": null,
+        "terminated": false
+      }
+    ]
+  },
+  {
+    "task_id": "diag_074",
+    "user_request": "Please complete operation update customer for case 74",
+    "expected_tool": "update_customer",
+    "ground_truth_failure": "premature_termination",
+    "steps": [
+      {
+        "tool_name": "update_customer",
+        "arguments": {
+          "customer_id": "value-74",
+          "field": "value-74",
+          "value": "value-74"
+        },
+        "error": null,
+        "terminated": true
+      }
+    ]
+  },
+  {
+    "task_id": "diag_075",
+    "user_request": "Please complete operation search orders for case 75",
+    "expected_tool": "search_orders",
+    "ground_truth_failure": "tool_selection",
+    "steps": [
+      {
+        "tool_name": "create_ticket",
+        "arguments": {},
+        "error": null,
+        "terminated": false
+      }
+    ]
+  },
+  {
+    "task_id": "diag_076",
+    "user_request": "Please complete operation get order for case 76",
+    "expected_tool": "get_order",
+    "ground_truth_failure": "missing_argument",
+    "steps": [
+      {
+        "tool_name": "get_order",
+        "arguments": {},
+        "error": null,
+        "terminated": false
+      }
+    ]
+  },
+  {
+    "task_id": "diag_077",
+    "user_request": "Please complete operation cancel order for case 77",
+    "expected_tool": "cancel_order",
+    "ground_truth_failure": "wrong_argument_type",
+    "steps": [
+      {
+        "tool_name": "cancel_order",
+        "arguments": {
+          "order_id": 999,
+          "reason": "value-77"
+        },
+        "error": null,
+        "terminated": false
+      }
+    ]
+  },
+  {
+    "task_id": "diag_078",
+    "user_request": "Please complete operation refund order for case 78",
+    "expected_tool": "refund_order",
+    "ground_truth_failure": "execution_error",
+    "steps": [
+      {
+        "tool_name": "refund_order",
+        "arguments": {
+          "order_id": "value-78",
+          "amount": 9.0
+        },
+        "error": "transient backend timeout",
+        "terminated": false
+      }
+    ]
+  },
+  {
+    "task_id": "diag_079",
+    "user_request": "Please complete operation update address for case 79",
+    "expected_tool": "update_address",
+    "ground_truth_failure": "premature_termination",
+    "steps": [
+      {
+        "tool_name": "update_address",
+        "arguments": {
+          "order_id": "value-79",
+          "address": "value-79"
+        },
+        "error": null,
+        "terminated": true
+      }
+    ]
+  },
+  {
+    "task_id": "diag_080",
+    "user_request": "Please complete operation search products for case 80",
+    "expected_tool": "search_products",
+    "ground_truth_failure": "tool_selection",
+    "steps": [
+      {
+        "tool_name": "search_orders",
+        "arguments": {},
+        "error": null,
+        "terminated": false
+      }
+    ]
+  },
+  {
+    "task_id": "diag_081",
+    "user_request": "Please complete operation get product for case 81",
+    "expected_tool": "get_product",
+    "ground_truth_failure": "missing_argument",
+    "steps": [
+      {
+        "tool_name": "get_product",
+        "arguments": {},
+        "error": null,
+        "terminated": false
+      }
+    ]
+  },
+  {
+    "task_id": "diag_082",
+    "user_request": "Please complete operation create ticket for case 82",
+    "expected_tool": "create_ticket",
+    "ground_truth_failure": "wrong_argument_type",
+    "steps": [
+      {
+        "tool_name": "create_ticket",
+        "arguments": {
+          "topic": 999,
+          "message": "value-82"
+        },
+        "error": null,
+        "terminated": false
+      }
+    ]
+  },
+  {
+    "task_id": "diag_083",
+    "user_request": "Please complete operation lookup policy for case 83",
+    "expected_tool": "lookup_policy",
+    "ground_truth_failure": "execution_error",
+    "steps": [
+      {
+        "tool_name": "lookup_policy",
+        "arguments": {
+          "policy": "value-83"
+        },
+        "error": "transient backend timeout",
+        "terminated": false
+      }
+    ]
+  },
+  {
+    "task_id": "diag_084",
+    "user_request": "Please complete operation check inventory for case 84",
+    "expected_tool": "check_inventory",
+    "ground_truth_failure": "premature_termination",
+    "steps": [
+      {
+        "tool_name": "check_inventory",
+        "arguments": {
+          "product_id": "value-84"
+        },
+        "error": null,
+        "terminated": true
+      }
+    ]
+  },
+  {
+    "task_id": "diag_085",
+    "user_request": "Please complete operation reserve inventory for case 85",
+    "expected_tool": "reserve_inventory",
+    "ground_truth_failure": "execution_error",
+    "steps": [
+      {
+        "tool_name": "search_orders",
+        "arguments": {},
+        "error": null,
+        "terminated": false
+      }
+    ]
+  },
+  {
+    "task_id": "diag_086",
+    "user_request": "Please complete operation quote shipping for case 86",
+    "expected_tool": "quote_shipping",
+    "ground_truth_failure": "missing_argument",
+    "steps": [
+      {
+        "tool_name": "quote_shipping",
+        "arguments": {
+          "weight": 7.0
+        },
+        "error": null,
+        "terminated": false
+      }
+    ]
+  },
+  {
+    "task_id": "diag_087",
+    "user_request": "Please complete operation track shipment for case 87",
+    "expected_tool": "track_shipment",
+    "ground_truth_failure": "wrong_argument_type",
+    "steps": [
+      {
+        "tool_name": "track_shipment",
+        "arguments": {
+          "tracking_no": 999
+        },
+        "error": null,
+        "terminated": false
+      }
+    ]
+  },
+  {
+    "task_id": "diag_088",
+    "user_request": "Please complete operation send email for case 88",
+    "expected_tool": "send_email",
+    "ground_truth_failure": "execution_error",
+    "steps": [
+      {
+        "tool_name": "send_email",
+        "arguments": {
+          "to": "value-88",
+          "subject": "value-88",
+          "body": "value-88"
+        },
+        "error": "transient backend timeout",
+        "terminated": false
+      }
+    ]
+  },
+  {
+    "task_id": "diag_089",
+    "user_request": "Please complete operation update customer for case 89",
+    "expected_tool": "update_customer",
+    "ground_truth_failure": "premature_termination",
+    "steps": [
+      {
+        "tool_name": "update_customer",
+        "arguments": {
+          "customer_id": "value-89",
+          "field": "value-89",
+          "value": "value-89"
+        },
+        "error": null,
+        "terminated": true
+      }
+    ]
+  },
+  {
+    "task_id": "diag_090",
+    "user_request": "Please complete operation search orders for case 90",
+    "expected_tool": "search_orders",
+    "ground_truth_failure": "tool_selection",
+    "steps": [
+      {
+        "tool_name": "cancel_order",
+        "arguments": {},
+        "error": null,
+        "terminated": false
+      }
+    ]
+  },
+  {
+    "task_id": "diag_091",
+    "user_request": "Please complete operation get order for case 91",
+    "expected_tool": "get_order",
+    "ground_truth_failure": "missing_argument",
+    "steps": [
+      {
+        "tool_name": "get_order",
+        "arguments": {},
+        "error": null,
+        "terminated": false
+      }
+    ]
+  },
+  {
+    "task_id": "diag_092",
+    "user_request": "Please complete operation cancel order for case 92",
+    "expected_tool": "cancel_order",
+    "ground_truth_failure": "wrong_argument_type",
+    "steps": [
+      {
+        "tool_name": "cancel_order",
+        "arguments": {
+          "order_id": 999,
+          "reason": "value-92"
+        },
+        "error": null,
+        "terminated": false
+      }
+    ]
+  },
+  {
+    "task_id": "diag_093",
+    "user_request": "Please complete operation refund order for case 93",
+    "expected_tool": "refund_order",
+    "ground_truth_failure": "execution_error",
+    "steps": [
+      {
+        "tool_name": "refund_order",
+        "arguments": {
+          "order_id": "value-93",
+          "amount": 4.0
+        },
+        "error": "transient backend timeout",
+        "terminated": false
+      }
+    ]
+  },
+  {
+    "task_id": "diag_094",
+    "user_request": "Please complete operation update address for case 94",
+    "expected_tool": "update_address",
+    "ground_truth_failure": "premature_termination",
+    "steps": [
+      {
+        "tool_name": "update_address",
+        "arguments": {
+          "order_id": "value-94",
+          "address": "value-94"
+        },
+        "error": null,
+        "terminated": true
+      }
+    ]
+  },
+  {
+    "task_id": "diag_095",
+    "user_request": "Please complete operation search products for case 95",
+    "expected_tool": "search_products",
+    "ground_truth_failure": "tool_selection",
+    "steps": [
+      {
+        "tool_name": "refund_order",
+        "arguments": {},
+        "error": null,
+        "terminated": false
+      }
+    ]
+  },
+  {
+    "task_id": "diag_096",
+    "user_request": "Please complete operation get product for case 96",
+    "expected_tool": "get_product",
+    "ground_truth_failure": "missing_argument",
+    "steps": [
+      {
+        "tool_name": "get_product",
+        "arguments": {},
+        "error": null,
+        "terminated": false
+      }
+    ]
+  },
+  {
+    "task_id": "diag_097",
+    "user_request": "Please complete operation create ticket for case 97",
+    "expected_tool": "create_ticket",
+    "ground_truth_failure": "execution_error",
+    "steps": [
+      {
+        "tool_name": "create_ticket",
+        "arguments": {
+          "topic": 999,
+          "message": "value-97"
+        },
+        "error": null,
+        "terminated": false
+      }
+    ]
+  },
+  {
+    "task_id": "diag_098",
+    "user_request": "Please complete operation lookup policy for case 98",
+    "expected_tool": "lookup_policy",
+    "ground_truth_failure": "execution_error",
+    "steps": [
+      {
+        "tool_name": "lookup_policy",
+        "arguments": {
+          "policy": "value-98"
+        },
+        "error": "transient backend timeout",
+        "terminated": false
+      }
+    ]
+  },
+  {
+    "task_id": "diag_099",
+    "user_request": "Please complete operation check inventory for case 99",
+    "expected_tool": "check_inventory",
+    "ground_truth_failure": "premature_termination",
+    "steps": [
+      {
+        "tool_name": "check_inventory",
+        "arguments": {
+          "product_id": "value-99"
+        },
+        "error": null,
+        "terminated": true
+      }
+    ]
+  },
+  {
+    "task_id": "diag_100",
+    "user_request": "Please complete operation reserve inventory for case 100",
+    "expected_tool": "reserve_inventory",
+    "ground_truth_failure": "tool_selection",
+    "steps": [
+      {
+        "tool_name": "refund_order",
+        "arguments": {},
+        "error": null,
+        "terminated": false
+      }
+    ]
+  },
+  {
+    "task_id": "diag_101",
+    "user_request": "Please complete operation quote shipping for case 101",
+    "expected_tool": "quote_shipping",
+    "ground_truth_failure": "missing_argument",
+    "steps": [
+      {
+        "tool_name": "quote_shipping",
+        "arguments": {
+          "weight": 2.0
+        },
+        "error": null,
+        "terminated": false
+      }
+    ]
+  },
+  {
+    "task_id": "diag_102",
+    "user_request": "Please complete operation track shipment for case 102",
+    "expected_tool": "track_shipment",
+    "ground_truth_failure": "wrong_argument_type",
+    "steps": [
+      {
+        "tool_name": "track_shipment",
+        "arguments": {
+          "tracking_no": 999
+        },
+        "error": null,
+        "terminated": false
+      }
+    ]
+  },
+  {
+    "task_id": "diag_103",
+    "user_request": "Please complete operation send email for case 103",
+    "expected_tool": "send_email",
+    "ground_truth_failure": "execution_error",
+    "steps": [
+      {
+        "tool_name": "send_email",
+        "arguments": {
+          "to": "value-103",
+          "subject": "value-103",
+          "body": "value-103"
+        },
+        "error": "transient backend timeout",
+        "terminated": false
+      }
+    ]
+  },
+  {
+    "task_id": "diag_104",
+    "user_request": "Please complete operation update customer for case 104",
+    "expected_tool": "update_customer",
+    "ground_truth_failure": "premature_termination",
+    "steps": [
+      {
+        "tool_name": "update_customer",
+        "arguments": {
+          "customer_id": "value-104",
+          "field": "value-104",
+          "value": "value-104"
+        },
+        "error": null,
+        "terminated": true
+      }
+    ]
+  },
+  {
+    "task_id": "diag_105",
+    "user_request": "Please complete operation search orders for case 105",
+    "expected_tool": "search_orders",
+    "ground_truth_failure": "tool_selection",
+    "steps": [
+      {
+        "tool_name": "check_inventory",
+        "arguments": {},
+        "error": null,
+        "terminated": false
+      }
+    ]
+  },
+  {
+    "task_id": "diag_106",
+    "user_request": "Please complete operation get order for case 106",
+    "expected_tool": "get_order",
+    "ground_truth_failure": "missing_argument",
+    "steps": [
+      {
+        "tool_name": "get_order",
+        "arguments": {},
+        "error": null,
+        "terminated": false
+      }
+    ]
+  },
+  {
+    "task_id": "diag_107",
+    "user_request": "Please complete operation cancel order for case 107",
+    "expected_tool": "cancel_order",
+    "ground_truth_failure": "wrong_argument_type",
+    "steps": [
+      {
+        "tool_name": "cancel_order",
+        "arguments": {
+          "order_id": 999,
+          "reason": "value-107"
+        },
+        "error": null,
+        "terminated": false
+      }
+    ]
+  },
+  {
+    "task_id": "diag_108",
+    "user_request": "Please complete operation refund order for case 108",
+    "expected_tool": "refund_order",
+    "ground_truth_failure": "execution_error",
+    "steps": [
+      {
+        "tool_name": "refund_order",
+        "arguments": {
+          "order_id": "value-108",
+          "amount": 9.0
+        },
+        "error": "transient backend timeout",
+        "terminated": false
+      }
+    ]
+  },
+  {
+    "task_id": "diag_109",
+    "user_request": "Please complete operation update address for case 109",
+    "expected_tool": "update_address",
+    "ground_truth_failure": "execution_error",
+    "steps": [
+      {
+        "tool_name": "update_address",
+        "arguments": {
+          "order_id": "value-109",
+          "address": "value-109"
+        },
+        "error": null,
+        "terminated": true
+      }
+    ]
+  },
+  {
+    "task_id": "diag_110",
+    "user_request": "Please complete operation search products for case 110",
+    "expected_tool": "search_products",
+    "ground_truth_failure": "tool_selection",
+    "steps": [
+      {
+        "tool_name": "reserve_inventory",
+        "arguments": {},
+        "error": null,
+        "terminated": false
+      }
+    ]
+  },
+  {
+    "task_id": "diag_111",
+    "user_request": "Please complete operation get product for case 111",
+    "expected_tool": "get_product",
+    "ground_truth_failure": "missing_argument",
+    "steps": [
+      {
+        "tool_name": "get_product",
+        "arguments": {},
+        "error": null,
+        "terminated": false
+      }
+    ]
+  },
+  {
+    "task_id": "diag_112",
+    "user_request": "Please complete operation create ticket for case 112",
+    "expected_tool": "create_ticket",
+    "ground_truth_failure": "wrong_argument_type",
+    "steps": [
+      {
+        "tool_name": "create_ticket",
+        "arguments": {
+          "topic": 999,
+          "message": "value-112"
+        },
+        "error": null,
+        "terminated": false
+      }
+    ]
+  },
+  {
+    "task_id": "diag_113",
+    "user_request": "Please complete operation lookup policy for case 113",
+    "expected_tool": "lookup_policy",
+    "ground_truth_failure": "execution_error",
+    "steps": [
+      {
+        "tool_name": "lookup_policy",
+        "arguments": {
+          "policy": "value-113"
+        },
+        "error": "transient backend timeout",
+        "terminated": false
+      }
+    ]
+  },
+  {
+    "task_id": "diag_114",
+    "user_request": "Please complete operation check inventory for case 114",
+    "expected_tool": "check_inventory",
+    "ground_truth_failure": "premature_termination",
+    "steps": [
+      {
+        "tool_name": "check_inventory",
+        "arguments": {
+          "product_id": "value-114"
+        },
+        "error": null,
+        "terminated": true
+      }
+    ]
+  },
+  {
+    "task_id": "diag_115",
+    "user_request": "Please complete operation reserve inventory for case 115",
+    "expected_tool": "reserve_inventory",
+    "ground_truth_failure": "tool_selection",
+    "steps": [
+      {
+        "tool_name": "search_orders",
+        "arguments": {},
+        "error": null,
+        "terminated": false
+      }
+    ]
+  },
+  {
+    "task_id": "diag_116",
+    "user_request": "Please complete operation quote shipping for case 116",
+    "expected_tool": "quote_shipping",
+    "ground_truth_failure": "missing_argument",
+    "steps": [
+      {
+        "tool_name": "quote_shipping",
+        "arguments": {
+          "weight": 7.0
+        },
+        "error": null,
+        "terminated": false
+      }
+    ]
+  },
+  {
+    "task_id": "diag_117",
+    "user_request": "Please complete operation track shipment for case 117",
+    "expected_tool": "track_shipment",
+    "ground_truth_failure": "wrong_argument_type",
+    "steps": [
+      {
+        "tool_name": "track_shipment",
+        "arguments": {
+          "tracking_no": 999
+        },
+        "error": null,
+        "terminated": false
+      }
+    ]
+  },
+  {
+    "task_id": "diag_118",
+    "user_request": "Please complete operation send email for case 118",
+    "expected_tool": "send_email",
+    "ground_truth_failure": "execution_error",
+    "steps": [
+      {
+        "tool_name": "send_email",
+        "arguments": {
+          "to": "value-118",
+          "subject": "value-118",
+          "body": "value-118"
+        },
+        "error": "transient backend timeout",
+        "terminated": false
+      }
+    ]
+  },
+  {
+    "task_id": "diag_119",
+    "user_request": "Please complete operation update customer for case 119",
+    "expected_tool": "update_customer",
+    "ground_truth_failure": "premature_termination",
+    "steps": [
+      {
+        "tool_name": "update_customer",
+        "arguments": {
+          "customer_id": "value-119",
+          "field": "value-119",
+          "value": "value-119"
+        },
+        "error": null,
+        "terminated": true
+      }
+    ]
+  }
+]
