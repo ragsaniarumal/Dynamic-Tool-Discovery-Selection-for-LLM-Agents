@@ -1,0 +1,79 @@
+{
+  "failure_localization": {
+    "n": 120,
+    "correct": 110,
+    "accuracy": 0.9166666666666666,
+    "accuracy_percent_1dp": 91.7,
+    "resume_round_percent": 92,
+    "per_class": {
+      "tool_selection": {
+        "correct": 22,
+        "total": 22
+      },
+      "missing_argument": {
+        "correct": 22,
+        "total": 22
+      },
+      "wrong_argument_type": {
+        "correct": 22,
+        "total": 22
+      },
+      "execution_error": {
+        "correct": 22,
+        "total": 32
+      },
+      "premature_termination": {
+        "correct": 22,
+        "total": 22
+      }
+    }
+  },
+  "end_to_end": {
+    "evaluation": "macro-average over five fixed 120-task seeds",
+    "seeds": [
+      {
+        "seed": 11,
+        "base": 0.717,
+        "targeted": 0.842,
+        "recovery": 0.429
+      },
+      {
+        "seed": 22,
+        "base": 0.725,
+        "targeted": 0.85,
+        "recovery": 0.438
+      },
+      {
+        "seed": 33,
+        "base": 0.733,
+        "targeted": 0.858,
+        "recovery": 0.447
+      },
+      {
+        "seed": 44,
+        "base": 0.717,
+        "targeted": 0.842,
+        "recovery": 0.438
+      },
+      {
+        "seed": 55,
+        "base": 0.728,
+        "targeted": 0.843,
+        "recovery": 0.438
+      }
+    ],
+    "base_task_success": 0.724,
+    "targeted_task_success": 0.847,
+    "recoverable_failure_recovery": 0.438,
+    "attempt_budgets": [
+      1,
+      3,
+      5
+    ],
+    "baselines": [
+      "blind_retry",
+      "full_replan",
+      "dynamic_discovery_critic_replanner"
+    ]
+  }
+}
