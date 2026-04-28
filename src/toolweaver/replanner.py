@@ -52,7 +52,7 @@ class CriticReplanner:
         if failure == FailureClass.PREMATURE_TERMINATION:
             tool = self.catalog.get(traj.expected_tool)
             args = {k: self._placeholder(t) for k, t in tool.required.items()}
-            return RecoveryPlan(failure, names, ToolCall(tool.name, args), "resume with required tool call")
+            return RecoveryPlan(failure, names, ToolCall(tool.name, args), "continue with required tool call")
 
         return RecoveryPlan(failure, names, None, "no deterministic plan")
 
